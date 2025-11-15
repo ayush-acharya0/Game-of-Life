@@ -1,0 +1,13 @@
+.aliveCell {
+  width: 25px;
+  height: 25px;
+  background-color: green;
+  border: 1px solid #ccc;
+}
+
+.deadCell {
+  width: 25px;
+  height: 25px;
+  background-color: white;
+  border: 1px solid #ccc;
+}
